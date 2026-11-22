@@ -260,3 +260,33 @@
         met duidelijke afspraken en de mens aan het stuur.
       bron_naam: "VRT NWS — Minister Demir maakt 10 miljoen euro vrij om onderwijs met AI te leren omgaan"
       bron_url: https://www.vrt.be/vrtnws/nl/2026/06/11/vlaamse-universiteiten-krijgen-10-miljoen-euro-om-ai-beleid-voor/
+
+- slug: schoolboek-in-ai
+  vraag: "Mag je een schoolboek of cursusmateriaal uploaden in een AI-tool om oefeningen te maken?"
+  context: >-
+    Ouders en leerkrachten gebruiken AI-tools om op basis van een schoolboek
+    oefentoetsen of extra oefeningen te genereren, maar over de
+    auteursrechtelijke toelaatbaarheid daarvan bestaat geen duidelijke
+    consensus.
+  standpunten:
+    - richting: "Kan voor privégebruik, onder voorwaarden"
+      samenvatting: >-
+        Een advocaat stelt dat het uploaden van een schoolboek in een AI-tool
+        voor louter privégebruik — bijvoorbeeld om thuis te oefenen — onder
+        bepaalde voorwaarden toegelaten kan zijn.
+      bron_naam: "Knack — Mag je een schoolboek in AI gooien om een oefentoets te maken?"
+      bron_url: https://www.knack.be/nieuws/technologie-ai-sociale-media-digitaal/mag-je-een-schoolboek-in-ai-gooien-om-een-oefentoets-te-maken/
+    - richting: "Risico op commercieel hergebruik voor AI-training"
+      samenvatting: >-
+        De uitgeverssector waarschuwt dat geüploade boeken AI-modellen kunnen
+        helpen trainen voor commerciële doeleinden, los van de bedoeling
+        waarmee iemand het boek uploadt.
+      bron_naam: "Knack — Mag je een schoolboek in AI gooien om een oefentoets te maken?"
+      bron_url: https://www.knack.be/nieuws/technologie-ai-sociale-media-digitaal/mag-je-een-schoolboek-in-ai-gooien-om-een-oefentoets-te-maken/
+    - richting: "Regelgeving is onduidelijk, nood aan expliciete aanduiding"
+      samenvatting: >-
+        Een onderzoeker wijst op de onduidelijke regelgeving rond dit gebruik
+        en pleit ervoor dat auteurs en uitgevers expliciet aangeven of hun
+        werk voor AI-training gebruikt mag worden.
+      bron_naam: "Knack — Mag je een schoolboek in AI gooien om een oefentoets te maken?"
+      bron_url: https://www.knack.be/nieuws/technologie-ai-sociale-media-digitaal/mag-je-een-schoolboek-in-ai-gooien-om-een-oefentoets-te-maken/
