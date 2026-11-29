@@ -8,11 +8,39 @@ permalink: /media/
 beschrijven alles in het Nederlands; de shows en boeken zelf zijn Nederlandstalig
 of internationaal.</p>
 
+<nav class="spring-nav" aria-label="Spring naar een deel van de Mediahoek">
+  Spring naar:
+  <a href="#podcasts-nederlandstalig">Nederlandstalige podcasts</a> ·
+  <a href="#podcasts-internationaal">Internationale podcasts</a> ·
+  <a href="#leeshoek">Leeshoek</a>
+</nav>
+
+{% comment %}
+  Nieuw toegevoegd: de drie recentste podcast-/vodcastitems over beide taalgroepen
+  heen, zodat een nieuw internationaal item niet onderaan de pagina verdwijnt.
+  Bewust zonder ingebedde speler: die staat bij het item zelf, verderop.
+{% endcomment %}
+<section class="media-nieuw" aria-labelledby="nieuw-toegevoegd">
+  <h2 id="nieuw-toegevoegd">Nieuw toegevoegd</h2>
+  <ul class="digest-lijst media-nieuw-lijst">
+    {% assign nieuwste = site.posts | where: "type", "podcast-vodcast" %}
+    {% for post in nieuwste limit: 3 %}
+    <li class="digest-item media-item">
+      <span class="digest-label media-label">
+        {% if post.regio contains "internationaal" %}Internationaal{% else %}Nederlandstalig{% endif %}
+      </span>
+      <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+      <p class="meta"><time>{{ post.date | date: "%-d %B %Y" }}</time></p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
 <div class="media-grid">
   <div class="kolom-podcasts">
     <h2>Podcasts &amp; vodcasts</h2>
 
-    <h3>Nederlandstalig</h3>
+    <h3 id="podcasts-nederlandstalig">Nederlandstalig</h3>
     <ul class="post-list">
       {% for post in site.posts %}
         {% if post.type == "podcast-vodcast" %}{% unless post.regio contains "internationaal" %}
@@ -27,7 +55,7 @@ of internationaal.</p>
       {% endfor %}
     </ul>
 
-    <h3>Internationaal</h3>
+    <h3 id="podcasts-internationaal">Internationaal</h3>
     <ul class="post-list">
       {% for post in site.posts %}
         {% if post.type == "podcast-vodcast" %}{% if post.regio contains "internationaal" %}

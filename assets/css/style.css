@@ -265,6 +265,16 @@ details[open] { box-shadow: 0 2px 8px rgba(35, 41, 70, .08); }
 .kolom-podcasts h2, .kolom-leeshoek h2 { margin-top: 0; }
 .kolom-artikels h2, .digest-paneel h2 { margin-top: 0; }
 
+/* mediahoek: springlinks en blok "Nieuw toegevoegd" boven het raster */
+.spring-nav { margin: 1rem 0; color: var(--muted); }
+.media-nieuw { margin: 1.2rem 0 1.8rem; }
+.media-nieuw h2 { margin: 0; font-size: 1.15rem; }
+.media-nieuw-lijst {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .9rem;
+}
+.media-nieuw-lijst .digest-item { margin: .6rem 0 0; }
+@media (max-width: 900px) { .media-nieuw-lijst { grid-template-columns: 1fr; gap: 0; } }
+
 /* digestpaneel rechts: eigen kleur en kader */
 .digest-paneel {
   background: linear-gradient(160deg, #eef0ff 0%, #f6ecff 100%);

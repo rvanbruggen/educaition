@@ -7,6 +7,18 @@ sitemap: false
 Versienummer staat in `_config.yml` (`version`) en wordt getoond in de sitefooter,
 samen met datum en uur van de laatste build (= laatste push naar `main`).
 
+## 0.8.2 — 2026-11-29
+
+- Mediahoek (/media/): nieuw blok "Nieuw toegevoegd" bovenaan met de drie recentste
+  podcast-/vodcastitems over beide taalgroepen heen (titel, datum en label
+  Nederlandstalig/Internationaal, zonder ingebedde speler). Aanleiding: een nieuw
+  internationaal item belandde onder de volledige Nederlandstalige lijst en was
+  daardoor pas na lang scrollen zichtbaar.
+- Mediahoek: springlinks onder de inleiding naar Nederlandstalige podcasts,
+  internationale podcasts en de Leeshoek (nieuwe ankers `#podcasts-nederlandstalig`
+  en `#podcasts-internationaal`; `#leeshoek` bestond al).
+- Nieuw Mediahoek-item: Radar by nexxworks met Vivienne Ming (toegevoegd in PR #1).
+
 ## 0.8.1 — 2026-11-29
 
 - Nieuw blok "Bron en credits" onder artikels die materiaal van derden beschrijven
