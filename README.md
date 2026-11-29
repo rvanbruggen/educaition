@@ -50,6 +50,25 @@ bron: https://...
 
 Gebruik alleen slugs die in `_data/tags.yml` staan.
 
+**Bronvermelding bij materiaal van derden** (cursussen, tools, lesmateriaal): voeg
+`bron_naam` toe en het blok "Bron en credits" verschijnt onder het artikel
+(`_includes/bronvermelding.html`). Optionele velden:
+
+```yaml
+bron_naam: Khan Academy
+bron_makers:
+  - {naam: "Code.org", url: "https://code.org/"}
+  - {naam: "aiEDU"}
+bron_taal: Engelstalig
+bron_gebruik: "Wij beschrijven en linken door; het materiaal staat bij de bron."
+bron_notitie: "Vermelding die de bron zelf vraagt, letterlijk overgenomen"
+bron_notitie_url: https://...
+bron_gecontroleerd: 2026-11-29
+```
+
+Vuistregel: beschrijf in eigen woorden en link door. Neem geen teksten, transcripties,
+lesplannen, logo's of beelden van de bron over zonder uitdrukkelijke licentie of toestemming.
+
 **Interne links in artikels:** gebruik altijd
 `[tekst]({{ site.baseurl }}{% post_url JJJJ-MM-DD-titel %})` — dus mét
 `{{ site.baseurl }}` ervoor. Sinds v0.4.2 (eigen domein) staat `baseurl` leeg

@@ -13,6 +13,8 @@ layout: default
     {{ content }}
   </div>
 
+  {% include bronvermelding.html item=page %}
+
   {% comment %} Verwante artikels: zelfde thema, nieuwste eerst, max 4. {% endcomment %}
   {% assign verwant = "" | split: "" %}
   {% for p in site.posts %}
