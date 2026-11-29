@@ -109,6 +109,24 @@ a.badge:hover { text-decoration: underline; }
 .verwant-artikels ul { list-style: none; padding: 0; }
 .verwant-artikels li { margin: .45rem 0; }
 .tag-pagina .tag-verwant h2 { font-size: 1.05rem; margin-top: 1.2rem; }
+
+/* ---- bronvermelding (posts met bron_naam) ---- */
+.bronvermelding {
+  margin-top: 2rem; padding: 1rem 1.2rem;
+  background: var(--amber-soft); border-left: 4px solid var(--amber); border-radius: 8px;
+  font-size: .92rem;
+}
+.bronvermelding h2 { font-size: 1.05rem; margin: 0 0 .6rem; }
+.bronvermelding dl { display: grid; grid-template-columns: max-content 1fr; gap: .3rem 1rem; margin: 0 0 .7rem; }
+.bronvermelding dt { font-weight: 600; color: var(--muted); }
+.bronvermelding dd { margin: 0; }
+.bronvermelding p { margin: .5rem 0 0; }
+.bronvermelding .bron-notitie { font-style: italic; }
+.bronvermelding .bron-disclaimer { color: var(--muted); font-size: .85rem; }
+@media (max-width: 520px) {
+  .bronvermelding dl { grid-template-columns: 1fr; gap: 0; }
+  .bronvermelding dd { margin-bottom: .4rem; }
+}
 .badge-vak { background: #e6f6ef; color: var(--vak); }
 .badge-thema { background: var(--amber-soft); color: var(--thema); }
 .badge-regio { background: #f3e8ff; color: var(--regio); }

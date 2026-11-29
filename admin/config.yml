@@ -166,6 +166,46 @@ collections:
         widget: string
         required: false
         hint: Link naar het originele artikel of document.
+      # --- Bronvermelding ("Bron en credits"-blok; verschijnt zodra Bron (naam) is ingevuld) ---
+      - label: Bron (naam)
+        name: bron_naam
+        widget: string
+        required: false
+        hint: "Uitgever of platform, bv. Khan Academy. Activeert het blok 'Bron en credits' onder het artikel."
+      - label: Makers
+        name: bron_makers
+        widget: list
+        required: false
+        hint: Wie het materiaal maakte, als dat (ook) anderen zijn dan de uitgever.
+        fields:
+          - { label: Naam, name: naam, widget: string }
+          - { label: URL, name: url, widget: string, required: false }
+      - label: Bron (taal)
+        name: bron_taal
+        widget: string
+        required: false
+        hint: "Bv. Engelstalig."
+      - label: Bron (gebruik)
+        name: bron_gebruik
+        widget: string
+        required: false
+        hint: Hoe we de bron gebruiken, bv. beschrijving in eigen woorden met doorlink.
+      - label: Bron (gevraagde vermelding)
+        name: bron_notitie
+        widget: string
+        required: false
+        hint: Vermelding die de bron zelf vraagt — letterlijk overnemen.
+      - label: Bron (link bij vermelding)
+        name: bron_notitie_url
+        widget: string
+        required: false
+      - label: Bron (nagekeken op)
+        name: bron_gecontroleerd
+        widget: datetime
+        format: YYYY-MM-DD
+        date_format: YYYY-MM-DD
+        time_format: false
+        required: false
       - label: Afbeelding
         name: image
         widget: image

@@ -7,6 +7,22 @@ sitemap: false
 Versienummer staat in `_config.yml` (`version`) en wordt getoond in de sitefooter,
 samen met datum en uur van de laatste build (= laatste push naar `main`).
 
+## 0.8.1 — 2026-11-29
+
+- Nieuw blok "Bron en credits" onder artikels die materiaal van derden beschrijven
+  (cursussen, tools, lesmateriaal): nieuwe include `_includes/bronvermelding.html`,
+  aangeroepen vanuit `_layouts/post.html`. Het blok verschijnt alleen als `bron_naam`
+  in de front matter staat; bestaande posts met enkel `bron:` blijven ongewijzigd.
+  Nieuwe front-matter-velden: `bron_naam`, `bron_makers` (lijst met `naam` en optioneel
+  `url`), `bron_taal`, `bron_gebruik`, `bron_notitie`, `bron_notitie_url` en
+  `bron_gecontroleerd`. Het blok toont de bron, de makers, een eventuele vermelding die
+  de bron zelf vraagt en een vaste zin dat EducAItion onafhankelijk is en geen inhoud
+  overneemt. Velden gespiegeld in `admin/config.yml`.
+- Twee nieuwe artikels die het blok gebruiken: de cursus *AI for education* van Khan
+  Academy (`type: gids-handleiding`) en de AI-tutor Khanmigo (`type: tool-review`).
+  Beide beschrijven in eigen woorden en linken door; er is geen inhoud, logo of
+  beeldmateriaal van de bron overgenomen.
+
 ## 0.8.0 — 2026-08-26
 
 - Sveltia CMS toegevoegd als beheerinterface op `/admin/`: nieuwe map `admin/`

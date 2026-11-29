@@ -1,0 +1,50 @@
+{% comment %}
+  Bronvermelding ("Bron en credits") voor posts die materiaal van derden
+  beschrijven en ernaar doorlinken (cursussen, tools, lesmateriaal).
+  Verschijnt alleen als `bron_naam` in de front matter staat; bestaande posts
+  met enkel `bron:` blijven dus ongewijzigd.
+
+  Front matter:
+    bron: <url>                    — link naar het origineel (bestaand veld)
+    bron_naam: <naam>              — uitgever/platform, bv. Khan Academy
+    bron_makers:                   — wie het materiaal maakte (optioneel)
+      - {naam: "Code.org", url: "https://code.org/"}
+      - {naam: "aiEDU"}            — url is optioneel
+    bron_taal: <tekst>             — bv. Engelstalig (optioneel)
+    bron_gebruik: <tekst>          — hoe wij de bron gebruiken (optioneel)
+    bron_notitie: <tekst>          — vermelding die de bron zelf vraagt,
+                                     letterlijk overgenomen (optioneel)
+    bron_notitie_url: <url>        — maakt van die vermelding een link (optioneel)
+    bron_gecontroleerd: JJJJ-MM-DD — wanneer de gegevens nagekeken zijn (optioneel)
+
+  Aanroep: {% include bronvermelding.html item=page %}
+{% endcomment %}
+{% assign item = include.item %}
+{% if item.bron_naam %}
+<aside class="bronvermelding" aria-labelledby="bronvermelding-titel">
+  <h2 id="bronvermelding-titel">Bron en credits</h2>
+  <dl>
+    <dt>Bron</dt>
+    <dd>{% if item.bron %}<a href="{{ item.bron }}" rel="noopener">{{ item.bron_naam }}</a>{% else %}{{ item.bron_naam }}{% endif %}{% if item.bron_taal %} — {{ item.bron_taal }}{% endif %}</dd>
+    {% if item.bron_makers %}
+    <dt>Makers</dt>
+    <dd>{% for m in item.bron_makers %}{% if m.url %}<a href="{{ m.url }}" rel="noopener">{{ m.naam }}</a>{% else %}{{ m.naam }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</dd>
+    {% endif %}
+    {% if item.bron_gebruik %}
+    <dt>Gebruik</dt>
+    <dd>{{ item.bron_gebruik }}</dd>
+    {% endif %}
+    {% if item.bron_gecontroleerd %}
+    <dt>Nagekeken</dt>
+    <dd><time datetime="{{ item.bron_gecontroleerd | date: '%Y-%m-%d' }}">{{ item.bron_gecontroleerd | date: "%-d %B %Y" }}</time></dd>
+    {% endif %}
+  </dl>
+  {% if item.bron_notitie %}
+  <p class="bron-notitie" lang="en">{% if item.bron_notitie_url %}<a href="{{ item.bron_notitie_url }}" rel="noopener">{{ item.bron_notitie }}</a>{% else %}{{ item.bron_notitie }}{% endif %}</p>
+  {% endif %}
+  <p class="bron-disclaimer">EducAItion is een onafhankelijk initiatief en is niet
+  verbonden aan, gesponsord door of onderschreven door {{ item.bron_naam }}{% if item.bron_makers %} of de
+  genoemde makers{% endif %}. Alle rechten op het materiaal blijven bij de makers: wij beschrijven
+  het in eigen woorden en linken door, we nemen geen inhoud over.</p>
+</aside>
+{% endif %}
