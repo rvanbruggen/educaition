@@ -134,6 +134,16 @@
         procentpunt — een tegengewicht voor de Maryland-studie hierboven.
       bron_naam: "arXiv — StudentBench (preprint, ingediend 23 september 2026)"
       bron_url: https://arxiv.org/abs/2609.28470
+    - richting: "Onder toezicht van de leraar: positieve resultaten"
+      samenvatting: >-
+        Een Brits gerandomiseerd experiment bij 165 leerlingen (13-15 jaar), door Google
+        voorgesteld op zijn "AI for Learning Forum" (18 november 2026), vond dat leerlingen
+        die onder toezicht van hun leraar met de AI-tutor LearnLM werkten 5,5 procentpunt
+        vaker zelfstandig nieuwe wiskundeproblemen konden oplossen dan leerlingen die enkel
+        menselijke begeleiding kregen, met een foutenpercentage van amper 0,1% in de
+        AI-berichten — een aanwijzing dat leraarstoezicht het verschil maakt.
+      bron_naam: "EdTech Innovation Hub — Google AI for Learning Forum"
+      bron_url: https://edtechinnovationhub.com/news/google-sets-out-new-ai-for-learning-commitments-with-30-million-funding-pledge
 
 - slug: toetsing
   vraag: "Moeten examens terug naar pen, papier en mondeling?"
@@ -181,6 +191,16 @@
         in één keer een hele cohort kan treffen, niet enkel individuele fraudeurs.
       bron_naam: "The Kyunghyang Shinmun — Konkuk-universiteit laat examen overdoen na AI-fraude"
       bron_url: https://www.khan.co.kr/en/article/202610232200017
+    - richting: "Toezichthouders verstrengen sancties voor onaangegeven gebruik"
+      samenvatting: >-
+        Sir Ian Bauckham, hoofdregulator van de Britse examentoezichthouder Ofqual,
+        verklaarde in november 2026 dat leerlingen die zonder melding AI of slimme brillen
+        gebruiken voor schoolwerk in extreme gevallen hun volledige GCSE- of
+        A-level-kwalificatie kunnen verliezen. Ofqual overweegt niet-gesuperviseerde
+        opdrachten te koppelen aan een mondeling of schriftelijk examen om de authenticiteit
+        te verifiëren — een ander spoor dan detectiesoftware.
+      bron_naam: "ITV News — Ofqual waarschuwt voor 'levensveranderende' sancties"
+      bron_url: https://www.itv.com/news/2026-11-17/pupils-who-use-ai-to-complete-coursework-face-life-altering-penalties-ofqual
 
 - slug: kansengelijkheid
   vraag: "Verkleint AI de kansenongelijkheid — of vergroot ze die?"
