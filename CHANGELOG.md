@@ -7,6 +7,15 @@ sitemap: false
 Versienummer staat in `_config.yml` (`version`) en wordt getoond in de sitefooter,
 samen met datum en uur van de laatste build (= laatste push naar `main`).
 
+## 0.8.3 — 2026-11-30
+
+- Ter discussie (/discussie/): de kaarten onder "De standpunten in dit debat" staan nu
+  met hoogstens vijf per rij en worden gelijkmatig over de rijen verdeeld (acht
+  standpunten worden 4 + 4, zes worden 3 + 3). Voorheen bepaalde enkel de schermbreedte
+  het aantal kolommen, waardoor de kaarten smal werden en er een of twee op een tweede
+  rij belandden. Het aantal kolommen wordt in `discussie.html` berekend en als `--kol`
+  aan `.standpunten` meegegeven; op smalle schermen blijven het er automatisch minder.
+
 ## 0.8.2 — 2026-11-29
 
 - Mediahoek (/media/): nieuw blok "Nieuw toegevoegd" bovenaan met de drie recentste

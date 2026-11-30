@@ -27,7 +27,11 @@ oordelen. Suggesties voor nieuwe discussievragen zijn welkom via
   </header>
   <div class="standpunten-blok">
     <p class="standpunten-label">De standpunten in dit debat</p>
-    <div class="standpunten">
+    {%- comment -%} hoogstens 5 per rij, gelijkmatig verdeeld over de rijen {%- endcomment %}
+    {%- assign aantal = d.standpunten | size -%}
+    {%- assign rijen = aantal | plus: 4 | divided_by: 5 -%}
+    {%- assign kolommen = aantal | plus: rijen | minus: 1 | divided_by: rijen %}
+    <div class="standpunten" style="--kol: {{ kolommen }}">
       {% for s in d.standpunten %}
       <div class="standpunt">
         <h3>{{ s.richting }}</h3>
