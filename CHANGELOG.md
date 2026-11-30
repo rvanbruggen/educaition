@@ -7,6 +7,12 @@ sitemap: false
 Versienummer staat in `_config.yml` (`version`) en wordt getoond in de sitefooter,
 samen met datum en uur van de laatste build (= laatste push naar `main`).
 
+## 0.9.2 — 2026-11-30
+
+- Homepage: kort artikel dat de nieuwe sectie "AI per vak" aankondigt en vakleerkrachten
+  en vakdidactici uitnodigt om te reageren (`_posts/2026-11-30-nieuw-ai-per-vak.md`), met
+  een eigen illustratie als thumbnail (`assets/img/ai-per-vak.png`).
+
 ## 0.9.1 — 2026-11-30
 
 - "AI per vak": illustraties toegevoegd aan `/vak/` en `/vak/wiskunde/`, allemaal eigen
