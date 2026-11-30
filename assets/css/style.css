@@ -159,6 +159,21 @@ a.badge:hover { text-decoration: underline; }
   padding: 1.6rem 1.8rem;
 }
 
+/* tabellen en citaatblokken in lange pagina's (o.a. /vak/) */
+.page table, .post table {
+  width: 100%; border-collapse: collapse; margin: 1rem 0 1.4rem; font-size: .93rem;
+  display: block; overflow-x: auto;
+}
+.page th, .page td, .post th, .post td {
+  border: 1px solid var(--line); padding: .55rem .7rem; text-align: left; vertical-align: top;
+}
+.page th, .post th { background: var(--accent-soft); font-weight: 600; }
+.page blockquote, .post blockquote {
+  margin: 1rem 0; padding: .7rem 1rem; border-left: 4px solid var(--accent);
+  background: var(--accent-soft); border-radius: 0 8px 8px 0;
+}
+.page blockquote p, .post blockquote p { margin: 0; }
+
 /* ---- filters ---- */
 .filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: .8rem; margin: 1rem 0 1.5rem; }
 .filters label { display: block; font-size: .8rem; font-weight: 600; color: var(--muted); margin-bottom: .2rem; }

@@ -7,6 +7,23 @@ sitemap: false
 Versienummer staat in `_config.yml` (`version`) en wordt getoond in de sitefooter,
 samen met datum en uur van de laatste build (= laatste push naar `main`).
 
+## 0.9.0 — 2026-11-30
+
+- Nieuwe sectie "AI per vak" (`/vak/`), als proefversie: tien uitgangspunten voor elk
+  vak, telkens met de bron erbij, en een eerste vakleidraad voor wiskunde
+  (`/vak/wiskunde/`) met negen leidraden, een overzicht van het wiskundeonderzoek op de
+  site en een tabel "wanneer zonder AI, wanneer met". Elke uitspraak is gelabeld als
+  **Onderzoek** (studie die we bespraken), **Robot-Proof** (principe uit het boek van
+  Vivienne Ming) of **In de les** (onze eigen, niet-geteste vertaling). De sectie staat
+  in de navigatie als "Per vak", nog niet op de homepage.
+- Leeshoek: bespreking toegevoegd van *Robot-Proof* (Vivienne Ming, Wiley, 2026), in
+  hetzelfde stramien als de andere boeken. Gebaseerd op inhoudsopgave, een vrijgegeven
+  fragment, interviews en recensies, niet op de volledige tekst. De bespreking vermeldt
+  uitdrukkelijk dat Mings eigen experiment een pilootstudie zonder peer review is en dat
+  de cijfers erover per interview verschillen.
+- CSS: basisopmaak voor tabellen en citaatblokken in posts en pagina's (voorheen
+  ongestileerd; de site gebruikte ze nog niet).
+
 ## 0.8.4 — 2026-11-30
 
 - Leeshoek (/media/#leeshoek): de vijftien boekbesprekingen zijn uitgebreid van een
