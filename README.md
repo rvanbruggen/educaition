@@ -69,6 +69,14 @@ bron_gecontroleerd: 2026-11-29
 Vuistregel: beschrijf in eigen woorden en link door. Neem geen teksten, transcripties,
 lesplannen, logo's of beelden van de bron over zonder uitdrukkelijke licentie of toestemming.
 
+**Boekbesprekingen (Leeshoek):** posts met `type: boek` volgen een vast stramien:
+een openingszin die op zichzelf leesbaar is (ze verschijnt als korte beschrijving in de
+Leeshoek en de zoekindex), een cursieve regel die zegt waarop de bespreking gebaseerd
+is, en daarna de koppen "In het kort", opbouw/kernideeën, "Wat zeggen recensenten?"
+(lof én kritiek, met naam en bron), "Voor wie is dit boek?" en "Bronnen". Parafraseer
+in eigen woorden, citeer hoogstens één korte zin per bron en markeer eigen
+inschattingen als dusdanig. Vul in de front matter `auteur`, `uitgever` en `isbn` in.
+
 **Interne links in artikels:** gebruik altijd
 `[tekst]({{ site.baseurl }}{% post_url JJJJ-MM-DD-titel %})` — dus mét
 `{{ site.baseurl }}` ervoor. Sinds v0.4.2 (eigen domein) staat `baseurl` leeg

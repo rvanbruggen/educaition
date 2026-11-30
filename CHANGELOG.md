@@ -7,6 +7,29 @@ sitemap: false
 Versienummer staat in `_config.yml` (`version`) en wordt getoond in de sitefooter,
 samen met datum en uur van de laatste build (= laatste push naar `main`).
 
+## 0.8.4 — 2026-11-30
+
+- Leeshoek (/media/#leeshoek): de vijftien boekbesprekingen zijn uitgebreid van een
+  korte alinea tot een volwaardige bespreking van 500 tot 1000 woorden. Elke post
+  volgt nu hetzelfde stramien: "In het kort" (wat, kernidee, relevantie voor
+  onderwijs, kanttekening), opbouw en kernideeën van het boek, wat recensenten zeggen
+  (lof én kritiek, telkens met naam en bron), voor wie het boek geschikt is, interne
+  links naar verwante artikels en een lijst "Bronnen". De eerste zin van elke post
+  bleef zo goed als ongewijzigd, omdat de Leeshoek en de zoekindex die als korte
+  beschrijving gebruiken.
+- De besprekingen zijn gebaseerd op uitgeversinformatie, inhoudsopgaven en recensies
+  van derden, niet op de volledige tekst van de boeken. Dat staat bovenaan elke
+  bespreking vermeld. Waar we geen onafhankelijke recensies vonden (vooral bij
+  Nederlandstalige titels), zeggen we dat uitdrukkelijk. Eigen inschattingen zijn als
+  dusdanig gemarkeerd.
+- Correcties bij het nakijken van de bronnen: *Handboek AI-didactiek* is intussen aan
+  een tweede, herziene druk toe (204 blz., ISBN 9789082661866); bij *Teaching with AI*
+  is de bewering dat de tweede editie "Teach with AI" heet geschrapt, want de uitgever
+  voert ze onder dezelfde titel; bij *Beter, leuker, sneller 2.0* stond een interne
+  link zonder linktekst in de openingszin, waardoor de ruwe URL in de Leeshoek
+  verscheen.
+- Front matter: `isbn` en `uitgever` aangevuld waar ze ontbraken.
+
 ## 0.8.3 — 2026-11-30
 
 - Ter discussie (/discussie/): de kaarten onder "De standpunten in dit debat" staan nu
