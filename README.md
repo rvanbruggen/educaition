@@ -29,7 +29,7 @@ feedback via GitHub:
 - `digest.html` — "Samengevat": overzicht van wekelijkse samenvattingen (posts met `type: digest` of `digest-internationaal`; URL blijft `/digest/`)
 - `academisch.html` — Academische hoek (posts met `type: academische-publicatie`)
 - `media.html` — Mediahoek: podcasts en vodcasts (posts met `type: podcast-vodcast`)
-- `vak/` — "AI per vak" (proefversie): `index.md` met de tien uitgangspunten voor elk vak (`/vak/`) en één leidraad per vak, voorlopig alleen `wiskunde.md` (`/vak/wiskunde/`). Gewone pagina's met `layout: page`, geen posts.
+- `vak/` — "AI per vak" (proefversie): `index.md` met de tien uitgangspunten voor elk vak (`/vak/`) en één leidraad per vak, voorlopig alleen `wiskunde.md` (`/vak/wiskunde/`). Gewone pagina's met `layout: page`, geen posts. De illustraties zijn includes in `_includes/vak/` (eigen HTML/CSS, stijlen onderaan het blok "AI per vak" in `assets/css/style.css`).
 
 ## Nieuw artikel toevoegen
 

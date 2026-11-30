@@ -34,6 +34,8 @@ Dit is onze eigen redenering. Een klassieke wiskundeoefening is wat Vivienne Min
 goed gesteld probleem noemt: de methode is bekend en het antwoord kun je nakijken. Net
 daar zijn machines volgens haar sterk in. Dat heeft twee gevolgen.
 
+{% include vak/gesteld.html %}
+
 - **Het risico is groter.** Een leerling die een oefening aan een chatbot geeft, krijgt
   meteen een uitgewerkte oplossing. Het oefenen zelf, waar het om draait, valt dan weg.
   Het onderzoek hieronder bevestigt dat voor wiskunde.
@@ -43,6 +45,8 @@ daar zijn machines volgens haar sterk in. Dat heeft twee gevolgen.
 
 ## Wat zegt het onderzoek over AI en wiskunde?
 
+{% include vak/kerncijfers.html %}
+
 | Studie | Wie en wat | Wat we eruit meenemen |
 |---|---|---|
 | [PNAS-studie]({{ site.baseurl }}{% post_url 2026-08-22-pnas-ai-zonder-vangrails %}) | Gerandomiseerde studie bij middelbare scholieren wiskunde | Een gewone chatbot verbeterde de oefenprestaties, maar schaadde het leren zodra de AI wegviel. Een tutor met didactische vangrails vermeed die schade grotendeels. |
@@ -51,6 +55,7 @@ daar zijn machines volgens haar sterk in. Dat heeft twee gevolgen.
 | [Math with Matt]({{ site.baseurl }}{% post_url 2026-09-06-arxiv-math-with-matt-emotionele-steun-wiskunde %}) | Klasstudie algebra in het zevende leerjaar, preprint | Een tutor met emotionele steun leverde geen grotere leerwinst op, wel hetzelfde niveau in minder tijd en met minder hints. |
 | [Sneller klaar, minder geleerd]({{ site.baseurl }}{% post_url 2026-08-22-arxiv-sneller-klaar-minder-geleerd %}) | Studenten hoger onderwijs, preprint | De studietijd op wiskundeproblemen waar AI goed in is, daalde cumulatief met 26,9 procent over elf kwartalen. |
 | [14.637 chatbotantwoorden]({{ site.baseurl }}{% post_url 2026-08-30-arxiv-llm-tutor-scaffolding %}) | Universitair vak over AI (geen wiskunde), preprint | Meer dan 95 procent van de antwoorden van een LLM-tutor was uitleggen of oplossen. |
+{: .tabel-stapel}
 
 Geen van deze studies komt uit een Vlaamse klas. Wat ze gemeen hebben, is dat het
 ontwerp van de tool en de manier van gebruiken zwaarder wegen dan de vraag of er AI
@@ -58,42 +63,44 @@ gebruikt wordt.
 
 ## Negen leidraden voor de wiskundeles
 
-### 1. Oefen basisvaardigheden zonder AI in, en toets zonder AI
+### 1. Oefen basisvaardigheden zonder AI in, en toets zonder AI {#l1}
 
-- **Onderzoek.** In de PNAS-studie deden leerlingen met een gewone chatbot het beter
+{% include vak/pnas.html %}
+
+- **Onderzoek**{: .lbl .lbl-onderzoek} In de PNAS-studie deden leerlingen met een gewone chatbot het beter
   tijdens het oefenen, maar slechter zodra de AI wegviel. De studie over studietijd
   waarschuwt dat sneller klaar zijn ook betekent dat er minder kennis wordt opgebouwd.
-- **Robot-Proof.** Volgens Ming moet het begrip van de mens komen. In haar experiment
+- **Robot-Proof**{: .lbl .lbl-robotproof} Volgens Ming moet het begrip van de mens komen. In haar experiment
   deden studenten die het antwoord van het model overnamen het niet beter dan het model
   alleen.
-- **In de les.** Houd de eerste oefenreeks van een nieuw onderwerp AI-vrij, in de klas en
+- **In de les**{: .lbl .lbl-les} Houd de eerste oefenreeks van een nieuw onderwerp AI-vrij, in de klas en
   op papier. Leg aan leerlingen uit waarom: je oefent om het zelf te kunnen, niet om de
   oefening af te hebben. Toets wat leerlingen zonder AI kunnen.
 
-### 2. Vraag eerst een eigen poging
+### 2. Vraag eerst een eigen poging {#l2}
 
-- **Robot-Proof.** Bij Ming schrijft een leerling altijd eerst zelf een versie. AI geeft
+- **Robot-Proof**{: .lbl .lbl-robotproof} Bij Ming schrijft een leerling altijd eerst zelf een versie. AI geeft
   nooit het eindantwoord.
-- **Onderzoek.** In een
+- **Onderzoek**{: .lbl .lbl-onderzoek} In een
   [experiment met universiteitsstudenten]({{ site.baseurl }}{% post_url 2026-08-22-arxiv-leereffect-generatieve-ai %})
   behielden studenten die AI om uitleg vroegen meer leerwinst dan studenten die AI het
   werk lieten maken. Dat was geen wiskundestudie en het is een preprint.
-- **In de les.** Spreek een vaste regel af: wie AI wil gebruiken, toont eerst zijn eigen
+- **In de les**{: .lbl .lbl-les} Spreek een vaste regel af: wie AI wil gebruiken, toont eerst zijn eigen
   aanpak, ook als die vastloopt. Een halve oplossing met een duidelijke vraag ("ik weet
   niet hoe ik van stap 2 naar stap 3 ga") is een goed vertrekpunt.
 
-### 3. Kies een tutor die hints geeft, geen antwoordenmachine
+### 3. Kies een tutor die hints geeft, geen antwoordenmachine {#l3}
 
-- **Onderzoek.** De PNAS-studie en het
+- **Onderzoek**{: .lbl .lbl-onderzoek} De PNAS-studie en het
   [overzicht van de Europese Commissie]({{ site.baseurl }}{% post_url 2026-09-27-ec-friend-or-foe-generatieve-ai-leren %})
   wijzen in dezelfde richting: educatieve tools met vangrails doen het beter dan algemene
   chatbots. Een standaardtutor legt volgens de analyse van 14.637 antwoorden vooral uit en
   lost op. De studie met Math with Matt nuanceert de verwachtingen: een warmere tutor
   maakte leerlingen niet beter in algebra, wel efficiënter.
-- **Robot-Proof.** Ming noemt dit *productive friction*. Haar model "Socrates" gaf nooit
+- **Robot-Proof**{: .lbl .lbl-robotproof} Ming noemt dit *productive friction*. Haar model "Socrates" gaf nooit
   een antwoord en stelde alleen vragen. Studenten vonden het vervelend, maar werkten er
   beter door samen met het model.
-- **In de les.** Gebruik waar mogelijk een tool die ontworpen is om te begeleiden. Een
+- **In de les**{: .lbl .lbl-les} Gebruik waar mogelijk een tool die ontworpen is om te begeleiden. Een
   voorbeeld dat we bespraken is
   [Khanmigo]({{ site.baseurl }}{% post_url 2026-11-29-khanmigo-ai-tutor-en-lesassistent %}),
   al is de leerlingentutor daarvan voorlopig alleen in de Verenigde Staten te koop.
@@ -109,84 +116,77 @@ gebruikt wordt.
 Ga na of de tool die je kiest past binnen de afspraken van je school over leeftijd en
 privacy.
 
-### 4. Maak hulp vragen zichtbaar
+### 4. Maak hulp vragen zichtbaar {#l4}
 
-- **Onderzoek.** In het experiment met breuken kregen deelnemers hulp in drie treden:
+{% include vak/hinttrap.html %}
+
+- **Onderzoek**{: .lbl .lbl-onderzoek} In het experiment met breuken kregen deelnemers hulp in drie treden:
   een hint, een tussenstap of de volledige oplossing. Een kort bericht dat het gevolg van
   meteen de oplossing vragen benoemde, deed deelnemers duidelijk minder vaak het volledige
   antwoord opvragen (odds ratio 0,47) en verbeterde hun score zonder hulp (odds ratio
   1,51). De AI-assistent zelf verlaagde de testscore niet tegenover de groep zonder AI.
-- **In de les.** Werk met een hinttrap: eerst een hint, dan een tussenstap, en de
+- **In de les**{: .lbl .lbl-les} Werk met een hinttrap: eerst een hint, dan een tussenstap, en de
   oplossing pas als laatste redmiddel. Laat leerlingen bijhouden welke trede ze nodig
   hadden. Zeg het hardop als iemand meteen naar de oplossing grijpt: "dan lees je de
   stappen in plaats van ze te oefenen". Geef geen punten voor weinig hulp vragen, want
   dat werkte in het experiment niet.
 
-### 5. Plan en begeleid het gebruik
+### 5. Plan en begeleid het gebruik {#l5}
 
-- **Onderzoek.** In het experiment met Khanmigo probeerde 96 procent van de leerlingen de
+{% include vak/khanmigo.html %}
+
+- **Onderzoek**{: .lbl .lbl-onderzoek} In het experiment met Khanmigo probeerde 96 procent van de leerlingen de
   tutor minstens één keer, maar ze gebruikten hem daarna nauwelijks. De berichten die ze
   wel stuurden waren meestal kale antwoorden of klikken op voorgestelde vragen, geen
   wiskundig gesprek. De leerwinst was vergelijkbaar met oefenen zonder AI-hulp.
-- **In de les.** Doe klassikaal voor hoe een goed gesprek met een tutor verloopt: wat je
+- **In de les**{: .lbl .lbl-les} Doe klassikaal voor hoe een goed gesprek met een tutor verloopt: wat je
   al probeerde, waar je vastloopt, welke hint je vraagt. Bespreek daarna samen een paar
   gesprekken van leerlingen. Verwacht niet dat een tutor de begeleiding van de leerkracht
   vervangt.
 
-### 6. Laat AI de redenering aanvallen, en laat leerlingen AI nakijken
+### 6. Laat AI de redenering aanvallen, en laat leerlingen AI nakijken {#l6}
 
-- **Robot-Proof.** Met de *Nemesis prompt* vraag je AI om je eigen werk als strenge
+- **Robot-Proof**{: .lbl .lbl-robotproof} Met de *Nemesis prompt* vraag je AI om je eigen werk als strenge
   criticus aan te vallen. Daarna beslis je zelf welke kritiek terecht is. Voor kinderen
   noemt Ming dat de rol van "Chief AI Critic": AI is een feilbare medewerker die je
   bevraagt, geen autoriteit.
-- **In de les.** Twee werkvormen, allebei van ons:
-  - *De criticus.* Een leerling werkt een bewijs, een modelleringsopdracht of een
-    vraagstuk zelf uit en vraagt AI daarna om elke zwakke plek aan te wijzen. De leerling
-    noteert welke opmerkingen kloppen en welke niet, en waarom.
-  - *De nakijker.* Geef de klas een door AI uitgewerkte oplossing en laat leerlingen
-    zoeken of ze klopt, waar de redenering onduidelijk is en hoe het korter of eleganter
-    kan. Kies de oplossing zelf uit, zodat je weet wat er te vinden valt.
+- **In de les**{: .lbl .lbl-les} Twee werkvormen, allebei van ons, staan hieronder.
 
-### 7. Geef geregeld een slecht gesteld probleem
+{% include vak/werkvormen.html %}
 
-- **Robot-Proof.** Dit is het kernidee van het boek: de waarde van mensen verschuift naar
+### 7. Geef geregeld een slecht gesteld probleem {#l7}
+
+- **Robot-Proof**{: .lbl .lbl-robotproof} Dit is het kernidee van het boek: de waarde van mensen verschuift naar
   problemen waarbij ook de vraag nog niet vastligt.
-- **In de les.** Enkele voorbeelden van ons. Ze volgen geen leerplan en zijn bedoeld als
-  inspiratie.
-  - *Schatten en meten.* "Hoeveel water verbruikt onze school in een week?" Welke
-    gegevens heb je nodig, en hoe kom je eraan?
-  - *Functies en vergelijken.* "Welk abonnement is het voordeligst?" Dat hangt af van
-    aannames over het gebruik, die leerlingen zelf moeten kiezen en verdedigen.
-  - *Statistiek.* "Klopt deze krantenkop?" bij een dataset of grafiek, zonder dat de
-    methode gegeven is.
-  - *Meetkunde.* "Is de speelplaats groot genoeg?" Leerlingen moeten eerst bepalen wat
-    "groot genoeg" betekent.
+- **In de les**{: .lbl .lbl-les} Vier voorbeelden van ons staan hieronder.
 
-  Laat leerlingen eerst zelf de vraag scherpstellen en hun aannames opschrijven. AI komt
-  pas daarna, als criticus (leidraad 6). Beoordeel de vraagstelling en de aannames mee,
-  niet alleen de uitkomst.
+{% include vak/problemen.html %}
 
-### 8. Beoordeel ook vragen en fouten
+Laat leerlingen eerst zelf de vraag scherpstellen en hun aannames opschrijven. AI komt
+pas daarna, als criticus (leidraad 6). Beoordeel de vraagstelling en de aannames mee,
+niet alleen de uitkomst.
 
-- **Robot-Proof.** Ming raadt leerkrachten aan om minder uitsluitend juiste antwoorden op
+### 8. Beoordeel ook vragen en fouten {#l8}
+
+- **Robot-Proof**{: .lbl .lbl-robotproof} Ming raadt leerkrachten aan om minder uitsluitend juiste antwoorden op
   goed gestelde problemen te beoordelen, goede vragen te belonen en productief falen aan
   te moedigen. In een eigen studie zag ze dat de meeste studenten bang waren om publiek
   fout te zijn, ook zonder straf.
-- **Onderzoek.** In de studie met Math with Matt daalde de wiskundeangst in beide
+- **Onderzoek**{: .lbl .lbl-onderzoek} In de studie met Math with Matt daalde de wiskundeangst in beide
   versies van de tutor.
-- **In de les.** Vertaal Mings *Failure Resume* naar een foutenlogboek: leerlingen
+- **In de les**{: .lbl .lbl-les} Vertaal Mings *Failure Resume* naar een foutenlogboek: leerlingen
   noteren af en toe een fout die hen iets leerde. Geef bij een open opdracht een deel van
   de punten voor de kwaliteit van de vragen die een leerling stelde. Laat leerlingen een
   oplossing mondeling toelichten, zodat begrip en niet alleen de uitkomst telt.
 
-### 9. Gebruik AI voor je eigen voorbereiding, en kijk alles na
+### 9. Gebruik AI voor je eigen voorbereiding, en kijk alles na {#l9}
 
-- **Praktijk.** De
+- **Praktijk**{: .lbl .lbl-nota} De
   [Mathelo Prompt builder]({{ site.baseurl }}{% post_url 2026-11-27-klascement-mathelo-prompt-builder-wiskunde-eerste-graad %})
   helpt wiskundeleerkrachten in de eerste graad om prompts te maken die aansluiten op de
   leerplannen van de A-stroom en B-stroom. De lerarentools van Khanmigo zijn gratis en
   ondersteunen Nederlands, al is die taal volgens Khan Academy niet volledig getest.
-- **In de les.** AI voor de leerkracht is iets anders dan AI voor de leerling: jij hebt
+- **In de les**{: .lbl .lbl-les} AI voor de leerkracht is iets anders dan AI voor de leerling: jij hebt
   de vakkennis om de output te beoordelen. Reken elke gegenereerde oefening en oplossing
   zelf na voor je ze gebruikt.
 
@@ -224,6 +224,7 @@ De oorspronkelijke publicaties staan telkens onderaan de artikels waarnaar we li
 
 - Boek: [Robot-Proof (Vivienne Ming)]({{ site.baseurl }}{% post_url 2026-11-30-boek-robot-proof %}), met alle bronnen over het boek en het experiment
 - [PNAS-studie: generatieve AI zonder vangrails kan het leren schaden]({{ site.baseurl }}{% post_url 2026-08-22-pnas-ai-zonder-vangrails %})
+- Cijfers bij de PNAS-studie in de grafiek: [Without Guardrails, Generative AI Can Harm Education](https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education/), Knowledge at Wharton
 - [Tweejarig experiment met Khanmigo]({{ site.baseurl }}{% post_url 2026-08-30-nber-khanmigo-tweejarig-experiment %})
 - [Metacognitieve feedback tegen het uitbesteden van denkwerk]({{ site.baseurl }}{% post_url 2026-09-20-arxiv-metacognitieve-feedback-cognitief-uitbesteden %})
 - [Klasstudie met Math with Matt]({{ site.baseurl }}{% post_url 2026-09-06-arxiv-math-with-matt-emotionele-steun-wiskunde %})

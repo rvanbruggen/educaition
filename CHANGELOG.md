@@ -7,6 +7,21 @@ sitemap: false
 Versienummer staat in `_config.yml` (`version`) en wordt getoond in de sitefooter,
 samen met datum en uur van de laatste build (= laatste push naar `main`).
 
+## 0.9.1 — 2026-11-30
+
+- "AI per vak": illustraties toegevoegd aan `/vak/` en `/vak/wiskunde/`, allemaal eigen
+  werk (HTML/CSS, geen overgenomen beelden) en telkens met bronvermelding in het
+  onderschrift: een klikbaar overzicht van de tien uitgangspunten, de drie
+  samenwerkingspatronen uit Robot-Proof, een grafiek bij de PNAS-studie (oefenen met AI
+  tegenover de toets zonder AI), drie kerncijfers, het gebruik van Khanmigo, de
+  hinttrap, goed tegenover slecht gestelde problemen, twee werkvormen en vier
+  voorbeeldproblemen. De illustraties staan als includes in `_includes/vak/`.
+- De labels **Onderzoek**, **Robot-Proof** en **In de les** zijn nu gekleurde etiketten.
+- Bij de PNAS-studie staan nu de cijfers uit de studie (+48% en +127% bij het oefenen,
+  -17% op de toets zonder AI), met Knowledge at Wharton als bron.
+- Mobiel: de onderzoekstabel op `/vak/wiskunde/` wordt een reeks kaarten; andere brede
+  tabellen krijgen leesbare kolommen en scrollen horizontaal.
+
 ## 0.9.0 — 2026-11-30
 
 - Nieuwe sectie "AI per vak" (`/vak/`), als proefversie: tien uitgangspunten voor elk
