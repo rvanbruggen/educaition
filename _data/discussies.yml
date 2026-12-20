@@ -201,6 +201,17 @@
         te verifiëren — een ander spoor dan detectiesoftware.
       bron_naam: "ITV News — Ofqual waarschuwt voor 'levensveranderende' sancties"
       bron_url: https://www.itv.com/news/2026-11-17/pupils-who-use-ai-to-complete-coursework-face-life-altering-penalties-ofqual
+    - richting: "Brits toezicht: redesign van het examen zelf, niet enkel strengere regels"
+      samenvatting: >-
+        De Britse toezichthouder Office for Students (OfS) waarschuwt dat
+        "unsupervised, remotely completed assessments" een reëel risico vormen voor de
+        geloofwaardigheid van Britse diploma's. University College London voert daarom
+        mondelinge examens en gesloten-boek toetsen (handgeschreven en digitaal) in;
+        City St George's University of London vervangt klassieke essays door
+        in-class presentaties en andere opdrachtvormen die "de authentieke stem van de
+        student" vereisen.
+      bron_naam: "Free Malaysia Today (AFP) — Risk to degree credibility as UK students lean on AI"
+      bron_url: https://freemalaysiatoday.com/category/world/2026/12/10/risk-to-degree-credibility-as-uk-students-lean-on-ai
 
 - slug: kansengelijkheid
   vraag: "Verkleint AI de kansenongelijkheid — of vergroot ze die?"
