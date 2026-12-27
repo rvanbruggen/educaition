@@ -212,6 +212,17 @@
         student" vereisen.
       bron_naam: "Free Malaysia Today (AFP) — Risk to degree credibility as UK students lean on AI"
       bron_url: https://freemalaysiatoday.com/category/world/2026/12/10/risk-to-degree-credibility-as-uk-students-lean-on-ai
+    - richting: "Technische afscherming als alternatief voor volledige terugkeer naar pen en papier"
+      samenvatting: >-
+        Scholen kunnen digitale toetsen ook beveiligen met afschermsoftware zoals Safe
+        Exam Browser, de vergrendelde modus van Google Forms of Microsofts Take a Test,
+        in plaats van toetsvormen helemaal om te gooien. Het toelatingsexamen arts en
+        tandarts keerde in 2026 wel terug naar pen en papier nadat vijf kandidaten het
+        jaar voordien met ChatGPT hadden gefraudeerd; de Vlaamse toetsen zelf gebruiken
+        eigen beveiligingsmaatregelen, omdat afschermsoftware voorleessoftware kan
+        storen.
+      bron_naam: "Schoolit — Toetsen zonder AI-hulp: zo werken afgeschermde toetsomgevingen"
+      bron_url: https://schoolit.be/nieuws/digitaal-toetsen-ai-afgeschermd/
 
 - slug: kansengelijkheid
   vraag: "Verkleint AI de kansenongelijkheid — of vergroot ze die?"
@@ -291,6 +302,15 @@
         met duidelijke afspraken en de mens aan het stuur.
       bron_naam: "VRT NWS — Minister Demir maakt 10 miljoen euro vrij om onderwijs met AI te leren omgaan"
       bron_url: https://www.vrt.be/vrtnws/nl/2026/06/11/vlaamse-universiteiten-krijgen-10-miljoen-euro-om-ai-beleid-voor/
+    - richting: "Techbedrijven bieden een middenweg: uitschakelbaar in plaats van verplicht"
+      samenvatting: >-
+        Google laat scholen wereldwijd kiezen voor een versie van Search zonder AI
+        Overviews, AI Mode en Lens, instelbaar per leerlingengroep; ouders kunnen
+        dezelfde keuze thuis maken via Family Link. Dat geeft scholen een technische
+        middenweg tussen een volledig verbod en vrij gebruik, in plaats van voor een van
+        beide te moeten kiezen.
+      bron_naam: "Schoolit — Google laat scholen zoekmachine zonder AI-functies kiezen"
+      bron_url: https://schoolit.be/nieuws/search-zonder-ai-scholen/
 
 - slug: schoolboek-in-ai
   vraag: "Mag je een schoolboek of cursusmateriaal uploaden in een AI-tool om oefeningen te maken?"
