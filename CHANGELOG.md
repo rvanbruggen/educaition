@@ -7,6 +7,12 @@ sitemap: false
 Versienummer staat in `_config.yml` (`version`) en wordt getoond in de sitefooter,
 samen met datum en uur van de laatste build (= laatste push naar `main`).
 
+## 0.10.1 — 2027-01-02
+
+- Sitemap opgeschoond: `/admin/` en `/SEO-ACTION-PLAN/` staan niet langer in
+  `sitemap.xml` (`sitemap: false` in de front matter van `admin/index.html` en
+  `SEO-ACTION-PLAN.md`). De pagina's zelf blijven bereikbaar.
+
 ## 0.10.0 — 2027-01-02
 
 - Nieuwe look: Mondriaan-kleuren als accent. Rood, geel en blauw, zwarte lijnen en

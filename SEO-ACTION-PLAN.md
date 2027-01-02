@@ -1,3 +1,7 @@
+---
+sitemap: false
+---
+
 # SEO action plan — www.educaition.today
 
 *Audit date: 25 August 2026. Based on the live site (v0.6.6) and this repo.*
