@@ -6,7 +6,7 @@
   {% seo %}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.version }}">
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/logo.svg' | relative_url }}">
   {% feed_meta %}
@@ -23,20 +23,22 @@
       <span></span><span></span><span></span>
     </label>
     <nav>
-      <a href="{{ '/' | relative_url }}">Home</a>
-      <a href="{{ '/filter/' | relative_url }}">Artikels</a>
-      <a href="{{ '/vak/' | relative_url }}">Per vak</a>
-      <a href="{{ '/digest/' | relative_url }}">Samengevat</a>
-      <a href="{{ '/academisch/' | relative_url }}">Academisch</a>
-      <a href="{{ '/media/' | relative_url }}">Media</a>
-      <a href="{{ '/faq/' | relative_url }}">FAQ</a>
-      <a href="{{ '/discussie/' | relative_url }}">Ter discussie</a>
-      <a href="{{ '/over/' | relative_url }}">Over</a>
+      {% comment %} De link van de huidige pagina krijgt aria-current (blauwe lijn in de CSS). {% endcomment %}
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+      <a href="{{ '/filter/' | relative_url }}"{% if page.url == '/filter/' %} aria-current="page"{% endif %}>Artikels</a>
+      <a href="{{ '/vak/' | relative_url }}"{% if page.url contains '/vak/' %} aria-current="page"{% endif %}>Per vak</a>
+      <a href="{{ '/digest/' | relative_url }}"{% if page.url == '/digest/' %} aria-current="page"{% endif %}>Samengevat</a>
+      <a href="{{ '/academisch/' | relative_url }}"{% if page.url == '/academisch/' %} aria-current="page"{% endif %}>Academisch</a>
+      <a href="{{ '/media/' | relative_url }}"{% if page.url == '/media/' %} aria-current="page"{% endif %}>Media</a>
+      <a href="{{ '/faq/' | relative_url }}"{% if page.url == '/faq/' %} aria-current="page"{% endif %}>FAQ</a>
+      <a href="{{ '/discussie/' | relative_url }}"{% if page.url == '/discussie/' %} aria-current="page"{% endif %}>Ter discussie</a>
+      <a href="{{ '/over/' | relative_url }}"{% if page.url == '/over/' %} aria-current="page"{% endif %}>Over</a>
     </nav>
     <form class="header-zoek" action="{{ '/filter/' | relative_url }}" method="get" role="search">
       <input type="search" name="q" placeholder="Zoeken…" aria-label="Zoek op de site">
     </form>
   </header>
+  <div class="mondriaan-strook" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
   <main>
     {{ content }}
   </main>

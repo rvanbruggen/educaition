@@ -7,6 +7,25 @@ sitemap: false
 Versienummer staat in `_config.yml` (`version`) en wordt getoond in de sitefooter,
 samen met datum en uur van de laatste build (= laatste push naar `main`).
 
+## 0.10.0 — 2027-01-02
+
+- Nieuwe look: Mondriaan-kleuren als accent. Rood, geel en blauw, zwarte lijnen en
+  rechte hoeken verwijzen naar het Mondriaan-thema van de andere bruggen.com-sites.
+  De lay-out en de lettertypes (Fraunces en Inter) blijven die van EducAItion.
+  Verlopen, schaduwen en afgeronde hoeken zijn weg (`assets/css/style.css`).
+- Kleur als tagsoort: blauw voor niveau, geel voor vak, rood voor thema, een zwarte
+  lijn voor regio en grijs voor type.
+- Header: "AI" in de naam staat op een geel blok, er loopt een kleurstrook onder de
+  header en de link van de huidige pagina is onderlijnd (`_layouts/default.html`).
+- Homepage: naast de intro staat een Mondriaan-compositie met het aantal artikels,
+  samenvattingen, media-items en academische publicaties; de cijfers volgen
+  automatisch het aantal posts. "Samengevat" en "Mediahoek" hebben een gekleurd
+  kopblok (`index.html`).
+- Logo: de knopen van het netwerk zijn gekleurde vierkanten (`assets/img/logo.svg`,
+  `logo-512.png`); het deelbeeld voor sociale media volgt (`og-default.png`).
+- "AI per vak" en "Ter discussie": illustraties en debatblokken gebruiken dezelfde
+  drie kleuren (`_includes/vak/`).
+
 ## 0.9.2 — 2026-11-30
 
 - Homepage: kort artikel dat de nieuwe sectie "AI per vak" aankondigt en vakleerkrachten
