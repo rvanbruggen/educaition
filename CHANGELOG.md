@@ -7,6 +7,13 @@ sitemap: false
 Versienummer staat in `_config.yml` (`version`) en wordt getoond in de sitefooter,
 samen met datum en uur van de laatste build (= laatste push naar `main`).
 
+## 0.10.3 — 2027-01-02
+
+- SEO-actieplan van de site gehaald: `SEO-ACTION-PLAN.md` staat nu in `_internal/`.
+  Jekyll slaat mappen over die met een underscore beginnen, dus de pagina
+  `/SEO-ACTION-PLAN/` bestaat niet meer.
+- Nieuwe map `_internal/` voor interne werkdocumenten die niet op de site horen.
+
 ## 0.10.2 — 2027-01-02
 
 - "AI per vak": vier nieuwe leidraden (proefversie) voor fysica (`/vak/fysica/`), biologie
