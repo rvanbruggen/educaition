@@ -3,11 +3,35 @@ layout: default
 title: "AI en onderwijs in Vlaanderen — nieuws, onderzoek en beleid"
 body_class: home
 ---
-<h1>Dé hub voor AI en onderwijs, in Vlaanderen en de wereld</h1>
-<p class="intro">EducAItion is een verzamelpunt voor alles wat beweegt rond artificiële intelligentie
-in het onderwijs: nieuwsartikels, best practices, academisch onderzoek, podcasts, vodcasts
-en boeken, beleid en regelgeving. Alles is getagd en doorzoekbaar per niveau, vak, thema en regio,
-en wordt regelmatig geduid in onze samenvattingen. Voor leerkrachten, eerst en vooral.</p>
+{% comment %}
+  Tellers voor de Mondriaan-compositie naast de intro: artikels (alles wat geen
+  samenvatting, media of academische publicatie is), samenvattingen, media en
+  academische publicaties. Ze volgen automatisch het aantal posts.
+{% endcomment %}
+{% assign n_artikels = 0 %}{% assign n_digests = 0 %}{% assign n_media = 0 %}{% assign n_academisch = 0 %}
+{% for post in site.posts %}
+  {% if post.type == "digest" or post.type == "digest-internationaal" %}{% assign n_digests = n_digests | plus: 1 %}
+  {% elsif post.type == "podcast-vodcast" or post.type == "boek" %}{% assign n_media = n_media | plus: 1 %}
+  {% elsif post.type == "academische-publicatie" %}{% assign n_academisch = n_academisch | plus: 1 %}
+  {% else %}{% assign n_artikels = n_artikels | plus: 1 %}
+  {% endif %}
+{% endfor %}
+<div class="home-intro">
+  <div class="home-intro-tekst">
+    <h1>Dé hub voor AI en onderwijs, in Vlaanderen en de wereld</h1>
+    <p class="intro">EducAItion is een verzamelpunt voor alles wat beweegt rond artificiële intelligentie
+    in het onderwijs: nieuwsartikels, best practices, academisch onderzoek, podcasts, vodcasts
+    en boeken, beleid en regelgeving. Alles is getagd en doorzoekbaar per niveau, vak, thema en regio,
+    en wordt regelmatig geduid in onze samenvattingen.</p>
+    <p class="intro intro-slot">Voor leerkrachten, eerst en vooral.</p>
+  </div>
+  <nav class="compositie" aria-label="De site in cijfers">
+    <a class="comp-blauw" href="{{ '/filter/' | relative_url }}"><span class="comp-getal">{{ n_artikels }}</span><span>artikels</span></a>
+    <a class="comp-geel" href="{{ '/digest/' | relative_url }}"><span class="comp-getal">{{ n_digests }}</span><span>samenvattingen</span></a>
+    <a class="comp-rood" href="{{ '/media/' | relative_url }}"><span class="comp-getal">{{ n_media }}</span><span>podcasts, vodcasts en boeken</span></a>
+    <a class="comp-wit" href="{{ '/academisch/' | relative_url }}"><span class="comp-getal">{{ n_academisch }}</span><span>academische publicaties</span></a>
+  </nav>
+</div>
 
 <div class="home-grid">
   <section class="kolom-artikels">
