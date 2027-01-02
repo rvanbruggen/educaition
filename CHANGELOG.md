@@ -7,6 +7,13 @@ sitemap: false
 Versienummer staat in `_config.yml` (`version`) en wordt getoond in de sitefooter,
 samen met datum en uur van de laatste build (= laatste push naar `main`).
 
+## 0.10.4 — 2027-01-02
+
+- Homepage: kort artikel dat de vier nieuwe vakleidraden aankondigt (fysica, biologie,
+  aardrijkskunde en geschiedenis) en vakleerkrachten uitnodigt om te reageren
+  (`_posts/2027-01-02-ai-per-vak-vier-nieuwe-vakken.md`), met een eigen illustratie in
+  de Mondriaan-look als thumbnail (`assets/img/ai-per-vak-vier-vakken.png`).
+
 ## 0.10.3 — 2027-01-02
 
 - SEO-actieplan van de site gehaald: `SEO-ACTION-PLAN.md` staat nu in `_internal/`.
