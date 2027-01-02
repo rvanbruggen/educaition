@@ -3,7 +3,8 @@ layout: page
 title: "AI per vak: leidraden voor leerkrachten"
 description: >-
   Wat betekent het onderzoek over AI en leren voor jouw vak? Tien uitgangspunten
-  voor elke leerkracht, met bronnen, en een eerste leidraad voor wiskunde.
+  voor elke leerkracht, met bronnen, en leidraden voor wiskunde, fysica, biologie,
+  aardrijkskunde en geschiedenis.
 permalink: /vak/
 ---
 
@@ -13,9 +14,16 @@ aardrijkskunde. In deze reeks vertalen we wat we verzamelden naar leidraden per 
 hoe zet je AI zo in dat leerlingen er meer door leren, en hoe beperk je de schade die
 AI aan het leren kan toebrengen?
 
-*Dit is een proefversie van 30 november 2026. We beginnen met één vak,
-[wiskunde]({{ '/vak/wiskunde/' | relative_url }}). Opmerkingen en verbeteringen zijn
-welkom via de [Over-pagina]({{ '/over/' | relative_url }}).*
+*Dit is een proefversie. We begonnen op 30 november 2026 met wiskunde. Op 2 januari 2027
+kwamen fysica, biologie, aardrijkskunde en geschiedenis erbij. Opmerkingen en
+verbeteringen zijn welkom via de [Over-pagina]({{ '/over/' | relative_url }}).*
+
+## Kies je vak
+
+{% include vak/vakken.html %}
+
+Elke vakleidraad bouwt voort op tien uitgangspunten die voor elk vak gelden. Die lees je
+hieronder.
 
 ## Hoe lees je deze leidraden?
 
@@ -31,6 +39,10 @@ je zelf kunt inschatten hoe stevig iets staat.
   bewezen klaspraktijk.
 - **In de les**{: .lbl .lbl-les} Onze eigen vertaling naar de praktijk. Die is niet in een klas getest.
   Gebruik ze als vertrekpunt en toets ze aan je eigen ervaring en leerplan.
+
+In de vakleidraden staat soms een grijs etiket, zoals **Praktijk**{: .lbl .lbl-nota} of
+**Richtlijn**{: .lbl .lbl-nota}. Dat is een voorbeeld uit de praktijk of een aanbeveling
+van een vakvereniging, en dus geen onderzoek.
 
 ## Tien uitgangspunten voor elk vak
 
@@ -181,10 +193,17 @@ strategie.
 
 ## Leidraden per vak
 
-- [Wiskunde]({{ '/vak/wiskunde/' | relative_url }}) (proefversie)
+- [Wiskunde]({{ '/vak/wiskunde/' | relative_url }}) (proefversie van 30 november 2026)
+- [Fysica]({{ '/vak/fysica/' | relative_url }}) (proefversie van 2 januari 2027)
+- [Biologie]({{ '/vak/biologie/' | relative_url }}) (proefversie van 2 januari 2027)
+- [Aardrijkskunde]({{ '/vak/aardrijkskunde/' | relative_url }}) (proefversie van 2 januari 2027)
+- [Geschiedenis]({{ '/vak/geschiedenis/' | relative_url }}) (proefversie van 2 januari 2027)
 
-Andere vakken volgen als de aanpak voor wiskunde bruikbaar blijkt. Per vak zoeken we dan
-eerst vakspecifiek onderzoek en praktijkvoorbeelden.
+Per vak zochten we eerst vakspecifiek onderzoek en praktijkvoorbeelden. Dat onderzoek is
+niet voor elk vak even sterk. Voor wiskunde bestaan meerdere gerandomiseerde studies,
+voor fysica en biologie vonden we er telkens één. Voor aardrijkskunde en geschiedenis steunen we vooral op
+tests van wat AI maakt, op kleine studies en op richtlijnen van vakverenigingen. In elke
+leidraad staat daarom een rubriek "Wat we nog niet weten". Andere vakken volgen.
 
 ## Bronnen
 

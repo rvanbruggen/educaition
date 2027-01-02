@@ -7,6 +7,25 @@ sitemap: false
 Versienummer staat in `_config.yml` (`version`) en wordt getoond in de sitefooter,
 samen met datum en uur van de laatste build (= laatste push naar `main`).
 
+## 0.10.2 — 2027-01-02
+
+- "AI per vak": vier nieuwe leidraden (proefversie) voor fysica (`/vak/fysica/`), biologie
+  (`/vak/biologie/`), aardrijkskunde (`/vak/aardrijkskunde/`) en geschiedenis
+  (`/vak/geschiedenis/`). Zelfde opbouw als wiskunde: in het kort, waarom het vak een
+  bijzonder geval is, het vakspecifieke onderzoek in een tabel, acht leidraden met de
+  etiketten Onderzoek, Robot-Proof en In de les, een overzicht "zonder AI of met", wat we
+  nog niet weten en de bronnen.
+- Per vak eigen illustraties (HTML/CSS, geen overgenomen beelden, telkens met
+  bronvermelding) in `_includes/vak/<vak>/`: goed tegenover slecht gestelde problemen,
+  kerncijfers, twee werkvormen en vier voorbeeldproblemen. Aardrijkskunde heeft daarnaast
+  een figuur over kaarten uit AI en een grafiek over evaluatievormen, geschiedenis een
+  figuur met afspraken per opdracht. De includes gebruiken alleen de kleurvariabelen van
+  de site, geen vaste kleurcodes, en volgen dus de Mondriaan-look.
+- `/vak/`: bovenaan een vakkenoverzicht met vijf kaarten (`_includes/vak/vakken.html`), de
+  lijst "Leidraden per vak" onderaan is aangevuld, met een toelichting over hoe sterk het
+  onderzoek per vak is. Nieuw grijs etiket "Richtlijn" voor aanbevelingen van
+  vakverenigingen, naast het bestaande "Praktijk".
+
 ## 0.10.1 — 2027-01-02
 
 - Sitemap opgeschoond: `/admin/` en `/SEO-ACTION-PLAN/` staan niet langer in
